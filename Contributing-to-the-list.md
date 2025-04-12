@@ -10,3 +10,5 @@ When adding a game, it should start with a hash(#). Follow with the game's name.
 # Cabin Roleplay
 8310127828
 ```
+
+If you're unsure which category your game belongs in, check out our [listing guide](https://github.com/maji-git/roblox-vr-listing/wiki/VR-Listing-Categories).
