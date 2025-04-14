@@ -2,7 +2,7 @@
 
 ## ✅ **Native**
 
-Games in native category means that this game supports VR out of the box by the developer. Nexus VR games can also be included in this category if custom VR implementation is present.
+Games in native category means that this game supports VR out of the box by the developer. Nexus VR/Avatar Gestures games can also be included in this category if custom VR implementation is present.
 
 ## 👓 **Nexus VR** 
 
