@@ -6,7 +6,7 @@ Games in native category means that this game supports VR out of the box. Nexus 
 
 ## 👓 **Nexus VR** 
 
-Game with VR support through Nexus VR, an open-source VR system developed by TheNexusAvenger. Which allow you to animate your body in VR.
+Game with VR support through Nexus VR, an open-source VR system developed by TheNexusAvenger. Which allow you to animate your body in VR. Games that has Nexus VR without other VR implementation present will be listed in this category.
 
 ### How to determine a Nexus VR supported game
 
@@ -15,7 +15,7 @@ Game with VR support through Nexus VR, an open-source VR system developed by The
 
 ## 🦯 Avatar Gestures
 
-Game that uses Roblox's AvatarGestures API. Which allow you to animate your body in VR.
+Game that uses Roblox's AvatarGestures API. Which allow you to animate your body in VR. Games that has Avatar Gestures enabled without other VR implementation present will be listed in this category.
 
 ### How to determine an Avatar Gestures supported game
 
