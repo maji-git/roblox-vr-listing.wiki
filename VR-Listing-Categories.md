@@ -10,8 +10,9 @@ Game with VR support through Nexus VR, an open-source VR system developed by The
 
 ### How to determine a Nexus VR supported game
 
-1. Turn both of your controllers upside down to bring up Nexus VR menu
-2. Find "NexusVRCharacterModel" related scripts in Developer console.
+- Turn both of your controllers upside down to bring up Nexus VR menu
+- Find "NexusVRCharacterModel" related scripts in Developer console.
+- Press `CTRL` + `F9`, then look for "Nexus VR Character Model Loaded" message.
 
 ## 🦯 Avatar Gestures
 
@@ -19,7 +20,7 @@ Game that uses Roblox's AvatarGestures API. Which allow you to animate your body
 
 ### How to determine an Avatar Gestures supported game
 
-1. Your avatar animates in R15, and your avatar does not fade out when you enter first person.
+- Your avatar animates in R15, and your avatar does not fade out when you enter first person.
 
 # VR Tags
 
